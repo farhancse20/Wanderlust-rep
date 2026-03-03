@@ -1,0 +1,136 @@
+body {
+    font-family:"Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar {
+    height: 5rem;
+    background-color: #f8f9fa;
+}
+.fa-compass {
+    color: #ff5733;
+    font-size: 2rem;
+}
+.nav-link {
+    color: #222222 !important;
+}
+.nav-link:hover {
+    color: #ff5733 !important;
+}
+.nav-link.active {
+    font-weight: bold;
+    color: #ff5733 !important;
+}
+/* Footer */
+.f-info-links a {
+    color: #222222;
+    text-decoration: none;
+}
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+.f-info-socials a {
+    color: #222222;
+    margin-right: 1rem;
+    font-size: 1.2rem;
+}
+.f-info-socials a:hover {
+    text-decoration: underline;
+    color: #ff5733;
+}
+
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-info-socials a{
+    margin-right: 1.5rem;
+}
+
+.f-info {
+    width: 100%;
+    font-size: 1.2rem;
+    margin-right: 2rem;
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+/* Cards */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top {
+    border-radius: 1rem !important;
+    width: 100% !important;
+    height: 15rem;
+    object-fit: cover !important;
+}
+.card-body {
+    padding: 0 !important;
+}
+.card-text p{
+    font-weight:400;
+}
+.listing-link {
+    text-decoration: none;
+    color: #222222;
+}
+
+/* Card Effects */
+.card-img-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem !important;
+    opacity: 0;
+    transition: opacity 0.95s ease;
+}
+.card:hover .card-img-overlay {
+    opacity: 0.2;
+    background-color: #ebebeb;
+}
+/* New Page */
+
+.add-btn {
+    background-color: #ff5733 !important;
+    border: none !important;
+}
+/* New Page */
+.edit-btn {
+    background-color: #ff5733 !important;
+    border: none !important;
+}
+/* Show Page */
+
+.show-image {
+    height: 30vh !important;
+    object-fit: cover !important;
+    border-radius: 1rem !important;
+    margin-bottom: 1rem;
+}
+
+.btns {
+    display: flex;
+}
+.show-card {
+    padding-left: 0;
+    padding-right: 0;
+}

@@ -1,0 +1,62 @@
+<% layout("/layouts/boilerplate") %>
+
+    <div class="row mt-3">
+      <div class="col-8 offset-2">
+        <h3>Edit your Listing</h3>
+    <form method="POST"
+          novalidate 
+          class="needs-validation" 
+          action="/listings/<%= listing._id %>?_method=PUT"
+          enctype="multipart/form-data"
+          >
+      <div class="mb-3">
+      <label for="title" class="form-label">Title</label>
+      <input name="listing[title]" required value="<%= listing.title %>" type="text" class="form-control"/>
+      <div class="invalid-feedback">Please enter a Title.</div>
+      </div>
+      <!-- `image` is now a string in the schema, so no filename field is needed -->
+      <div class="mb-3">
+      <label for="description" class="form-label">Description</label>
+      <textarea name="listing[description]" class="form-control" required>
+      <%= listing.description %></textarea>
+      <div class="invalid-feedback">Please enter a Description.</div>
+    </div>
+    <div class="mb-3">
+      Original Image:
+      <img src="<%= listing.image.url %>" alt="Current Image" class="img-thumbnail mb-2" style="max-width: 200px;">
+    </div>
+    <div class="mb-3">
+      <label for="image" class="form-label">Upload New Image</label>
+      <input
+          name="listing[image]"
+          required 
+          class="form-control" type="file"
+       />
+      <div class="invalid-feedback">Please enter an Image URL.</div>
+    </div>
+    <div class="row">
+    <div class="mb-3 col-md-4">
+    <label for="price" class="form-label">Price</label>
+    <input name="listing[price]" required  value="<%= listing.price %>"  class="form-control" type="number" />
+    <div class="invalid-feedback">Please enter a Price.</div>
+    </div>
+    <div class="mb-3 col-md-8">
+      <label for="country" class="form-label">Country</label>
+      <input name="listing[country]" required  value="<%= listing.country %>"  class="form-control" type="text" />
+      <div class="invalid-feedback">Please enter a Country.</div>
+    </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="location" class="form-label">Location</label>
+      <input name="listing[location]" required  value="<%= listing.location %>"  class="form-control" type="text"/>
+      <div class="invalid-feedback">Please enter a Location.</div>
+    </div>
+      <button  class="btn btn-dark edit-btn mt-3">Edit</button>
+      <br><br>
+    </form>
+    </div>
+    </div>
+
+
+

@@ -1,0 +1,57 @@
+<% layout("/layouts/boilerplate") %>
+  <body>
+    <br><br>
+    <h3>Create a New Listing</h3>
+    <div class="row">
+      <div class="col-8 offset-2">
+    <form method="POST" action="/listings" novalidate class="needs-validation" enctype="multipart/form-data">
+      <div class="mb-3">
+      <label for="title" class="form-label">Title</label>
+      <input name="listing[title]" placeholder="Add a catchy title" type="text" class="form-control" required/>
+      <div class="invalid-feedback">Please enter a Title.
+      </div>
+      <div class="mb-3">
+      <label for="description" class="form-label">Description</label>
+      <textarea name="listing[description]" class="form-control" required placeholder="enter description">
+      </textarea>
+      <div class="invalid-feedback">Please enter a Description.</div>
+    </div>
+    <!-- <div class="mb-3">
+      <label for="image" class="form-label">Image URL</label>
+      <input name="listing[image]"
+       placeholder="enter image URL/Link"
+        class="form-control" type="text"/>
+    </div> -->
+    <div class="mb-3">
+      <label for="image" class="form-label">Upload Image</label>
+      <input 
+       name="listing[image]" class="form-control" type="file"/>
+    </div>
+    <div class="row">
+    <div class="mb-3 col-md-4">
+    <label for="price" class="form-label">Price</label>
+    <input name="listing[price]" placeholder="enter price" required class="form-control" type="number" />
+    <div class="invalid-feedback">Please enter a valid price.</div>
+    </div>
+    <!-- `image` is a string in the schema now; no filename hidden field needed -->
+
+    <div class="mb-3 col-md-8">
+      <label for="country" class="form-label">Country</label>
+      <input name="listing[country]" placeholder="enter country" required class="form-control" type="text" />
+      <div class="invalid-feedback">Please enter a country name.</div>
+    </div>
+    </div>
+
+    <div class="mb-3">
+      <label for="location" class="form-label">Location</label>
+      <input name="listing[location]" placeholder="enter location" required class="form-control" type="text"/>
+    <div class="invalid-feedback">Please enter a location.</div>
+    </div>
+    <br><br>
+      <button  class="btn btn-dark add-btn">Add</button>
+      <br><br>
+    </form>
+    </div>
+    </div>
+  </body>
+
